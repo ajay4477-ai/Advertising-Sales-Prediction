@@ -4,7 +4,7 @@ Advertising Sales Prediction using Multiple Linear Regression is a data analysis
 
 The steps involved in this project include:
 
-1. Data Collection: Collecting the required data for the project, either through publicly available sources or by conducting surveys or experiments.
+1. Data Collection: Collecting the required data for the project, through publicly available sources.
 
 2. Data Cleaning: Cleaning and processing the collected data to ensure that it is accurate, complete, and consistent. This step may involve removing outliers, handling missing values, and encoding categorical variables.
 
